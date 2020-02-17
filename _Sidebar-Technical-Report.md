@@ -8,5 +8,3 @@
 * [6.0 Conclusion](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/wiki/6.0-Conclusion)
 * [7.0 References](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/wiki/7.0-References)
 * [Appendix 1: Data Dictionary](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/wiki/Appendix-1:-Data-Dictionary)
-* [Appendix 2: Reflections](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/wiki/Appendix-2:-Reflections)
-* [Appendix 3: Use of Envisioning Cards](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/wiki/Appendix-3:-Use-of-Envisioning-Cards)
