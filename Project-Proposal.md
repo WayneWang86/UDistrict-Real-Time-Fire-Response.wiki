@@ -41,10 +41,10 @@ _**Attributes:**_ 7 , _**Observations:**_  1.41M
 <https://data.seattle.gov/Public-Safety/Seattle-Real-Time-Fire-911-Calls/kzjm-xkqj>
 
 ## 4.0 Information Visualizations
-![Fire Call Frequency Map](Data-Visualization/fire-call-frequency.png)
+![Fire Call Frequency Map](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/blob/master/Data-Visualization/fire-call-frequency.png)
 This graphic is a map showing the total fire calls occurrences around U-District from 2018-2019. The purple dots represent the occurrence of fire call on its location, and the size of dots represents the total occurrences (larger dot for larger number).  
 
-![Number of Incidents Calls, Histogram](Data-Visualization/number-incidents-UDistrict.png)
+![Number of Incidents Calls, Histogram](https://github.com/WayneWang86/UDistrict-Real-Time-Fire-Response/blob/master/Data-Visualization/number-incidents-UDistrict.png)
 This graphic is a histogram shows the number of incidents occurred around U-District from 2014 - 2017. To be more specific, this graphic shows the total number of incidents by quarters of the year. This could help researchers to find the potential relationship between seasons and the frequency of incident calls.
 
 ## 5.0 References
