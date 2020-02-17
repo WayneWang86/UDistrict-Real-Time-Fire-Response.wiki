@@ -1,0 +1,9 @@
+| Variable Name   | Description                                                                                                                               | Data Type  | Measurement Type |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------|
+| Address         | This variable indicates the specific address where an incident occured                                                                    | Characters | Nominal          |
+| Type            | This variable specifies the type of incident                                                                                              | Characters | Nominal          |
+| Datetime        | This variable indicates the date and time when the incident occurred                                                                      | Datetime   | Interval         |
+| Latitude        | This variable indicates the latitude of incident location                                                                                 | Doubles    | Ratio            |
+| Longitude       | This variable indicates the longitude of incident location                                                                                | Doubles    | Ratio            |
+| Report Location | This variable indicates the location(combination of latitude and longitude) of incident                                                   | List       | Ratio            |
+| Incident Number | This variable shows the incident number of an incident recorded in Seattle Fire Department’s database. It is unique for each observation. | Characters | Nominal          |
